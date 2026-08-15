@@ -1,3 +1,5 @@
+
+
 # Deep-Learning-Specialization
 Deep Learing Course material on cousera
 
@@ -11,7 +13,7 @@ Deep Learing Course material on cousera
 
 ## MOOC 3 - Structuring Machine Learning Projects
 * [week 1](https://github.com/BaoLocPham/DeepLearningCoursera/tree/master/MOOC%203%20-%20Structuring%20Machine%20Learning%20Projects/w1%20-%20ML%20Strategy%20(1))
-* [weel 2](https://github.com/BaoLocPham/DeepLearningCoursera/tree/master/MOOC%203%20-%20Structuring%20Machine%20Learning%20Projects/w2%20-%20ML%20Strategy%20(2))
+* [week 2](https://github.com/BaoLocPham/DeepLearningCoursera/tree/master/MOOC%203%20-%20Structuring%20Machine%20Learning%20Projects/w2%20-%20ML%20Strategy%20(2))
 ## MOOC 4 - Convolutional Network
 * [Labs](https://github.com/BaoLocPham/DeepLearningCoursera/tree/master/MOOC%204%20-%20Convolutional%20Network/lab)
 * [Quizzes](https://github.com/BaoLocPham/DeepLearningCoursera/tree/master/MOOC%204%20-%20Convolutional%20Network/quiz)
